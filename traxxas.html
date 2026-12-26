@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Traxxas RC car takeover</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="back" href="index.html" style="color:#e8f5ef;">← All options</a>
+      <h1>Traxxas RC car takeover</h1>
+      <p><span class="badge advanced">Advanced</span></p>
+    </div>
+  </header>
+  <main class="wrap">
+    <img class="project-hero" src="images/traxxas.jpg" alt="Raspberry Pi and PCA9685 mounted on a Traxxas RC chassis with ultrasonic sensor on the bumper">
+    <p>Bypass the receiver on an older, roughly 2013 Traxxas. The Pi drives the throttle ESC and steering servo through a PCA9685 board. Faster and more exciting, but a longer, trickier build with careful power handling.</p>
+    <p><strong>Do not power the Pi from the raw car battery.</strong> Use a buck converter (or separate 5&nbsp;V supply) for the Pi only.</p>
+
+    <dl class="detail">
+      <dt>Rough price</dt>
+      <dd>Parts beyond the car itself: PCA9685, USB Wi‑Fi dongle, ultrasonic sensor, buck converter, fuse and switch, plus filament for prints.</dd>
+      <dt>3D printing &amp; assembly</dt>
+      <dd>Print a tray to hold the Pi and PCA9685. Bypass the stock receiver and wire the Pi (via PCA9685) to the throttle ESC and steering servo. Route separate regulated 5&nbsp;V to the Pi; add fuse and switch on the appropriate feed.</dd>
+      <dt>Difficulty</dt>
+      <dd>Advanced — power, steering/throttle timing, and mechanical packaging need care.</dd>
+      <dt>Key parts</dt>
+      <dd>
+        <ul class="parts">
+          <li>PCA9685 PWM driver</li>
+          <li>USB Wi‑Fi dongle</li>
+          <li>Ultrasonic distance sensor</li>
+          <li>Buck converter (Pi on 5&nbsp;V, not raw battery)</li>
+          <li>Printed mounting tray</li>
+          <li>Fuse and power switch</li>
+          <li>Existing Traxxas chassis, ESC, and steering servo</li>
+        </ul>
+      </dd>
+    </dl>
+  </main>
+</body>
+</html>
